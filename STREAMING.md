@@ -4,6 +4,8 @@
 
 Streaming proactivity is a dedicated cross-cutting module: it connects **models, inference frameworks, memory, training data, and evaluation**. Paper entries remain in the bibliography. This guide asks who chooses the next output and what evidence can cause that choice.
 
+**December 28 scan:** [AAC-Bench](https://arxiv.org/abs/2612.40235) varies background sounds while someone speaks. [ALICE](https://arxiv.org/abs/2612.28911) tests initiating a turn alongside staying quiet. For a standing video request, compare [P2C](https://arxiv.org/abs/2612.36752) on cancelling a draft with [MERA](https://arxiv.org/abs/2612.19566) on suppressing repeated answers. [SVI-Bench](https://arxiv.org/abs/2612.20777) scores the whole trajectory.
+
 **December 10 scan:** [LiveCPR](https://arxiv.org/abs/2612.10144) and [EgoSOS](https://arxiv.org/abs/2612.01461) score unprompted reminders and alerts that are only useful while the moment lasts; [CoPlay](https://openraiser.github.io/CoPlayer/) and [Proact-VL2](https://arxiv.org/abs/2612.01017) train companions to choose between speaking and silence without a per-event request. [DuplexWorld-Omni](https://duplexworld.github.io/omni) and [PhysiOmniDuplex-Bench](https://arxiv.org/abs/2611.40424) test whether live agents raise visual cues or warnings unasked. Most other streaming work in this window answers standing requests: [MIRAGE](https://kyutai.org/mirage) releases models and data for frame-level timing, [BLIP-Live-Jev](https://github.com/SalesforceAIResearch/BLIPLiveJev) puts a small controller in front of an answer model, and [DriveStreamBench](https://github.com/AMAP-ML/DriveStreamBench), [StreamDriveBench](https://arxiv.org/abs/2612.03793) and [ProactiveAudioBench](https://arxiv.org/abs/2611.41621) measure user-conditioned alerts. The [full scan](docs/updates/2026-12-10.md) also covers non-streaming work and release status.
 
 **November 26 scan:** [FLUID](https://fluid-guidance.github.io/) distinguishes necessary interventions from optional ones and allows flexible evidence windows. [Speak When You See It](https://arxiv.org/abs/2611.30895) shows why timing-only baselines matter; [StreamCoach](https://arxiv.org/abs/2611.32281) applies evidence-gated feedback to sports technique. [StreamAff](https://arxiv.org/abs/2611.34067) waits for or retrieves a valid 3D grounding view, while [SVUBench](https://huggingface.co/datasets/yuxuanliang/SVUBench) adds long-stream and post-activation tests. The [full scan](docs/updates/2026-11-26.md) also covers non-streaming work and release status.
@@ -15,6 +17,14 @@ Streaming proactivity is a dedicated cross-cutting module: it connects **models,
 **Earlier check: 2026-10-31** (submission window October 23–31 UTC; newest returned submissions dated October 29). New video-model methods are **StreamVibe**, **SyncPro**, and **Live-OPSD**; **AskStream** and **Omni-InteractScope** add evaluation routes. **ProactMem / ProactiveStream** processes structured events, not native audiovisual streams. See the [scan and release report](docs/updates/2026-10-31.md).
 
 **Release recheck: 2026-10-24.** MemoProAgent (formerly ProPerAgent) now has public inference/evaluation code and eval800 memory histories; Ego4D videos need separate access and post-trained weights were not verified. Gander has public runtime/training files and Thinker/Talker weights; its full dataset remains pending. P3IBench still exposes inference/evaluation code and benchmark files, not a verified assistant checkpoint. SurgStreamer remains announced; EgoVoice still schedules release for November; StreamingJev has no verified release; PAM remains a website/helper-tool repository. These are artifact checks, not successful inference or reproduced scores.
+
+## December 28: Response Timing
+
+| Work | Core decision / mechanism | Verified release snapshot | Scope boundary |
+|---|---|---|---|
+| **P2C** | Wait, prepare, cancel a pending reply or speak | [Controller training and inference](https://github.com/Zenithwaltzxystus/Prepare-to-Commit) | A user specifies the event to monitor. |
+| **StreamingWAS** | Gate a frozen model using accumulated visual evidence | [Project](https://pwang322.github.io/StreamingWAS/) · README-only repository at review | The question already exists. PAS gives temporal credit for correct answers. |
+| **MERA** | Check past replies before answering again | [Paper](https://arxiv.org/abs/2612.19566) | Count missed events alongside duplicate responses. |
 
 ## November 15: New Models and Evaluation
 

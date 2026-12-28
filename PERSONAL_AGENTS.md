@@ -10,6 +10,8 @@ The collection's umbrella remains **proactive agents**. A personal chatbot, pers
 
 | Question | Representative entry | What to read for |
 |---|---|---|
+| When should the assistant volunteer help on a phone? | [ProSeek-Bench](https://arxiv.org/abs/2612.26541) | Compare what was visible with the evidence the agent chose to seek before making a suggestion. |
+| Does an old commitment warrant a reminder today? | [LifeArcBench](https://arxiv.org/abs/2612.26010) | Inspect reminder timing separately from permission to make a change. |
 | What need can be inferred before a complete command? | [Proactive Agent](https://arxiv.org/abs/2410.12361), [PersonalAlign / HIM-Agent](https://aclanthology.org/2026.acl-long.1669/) | Task anticipation and the distinction between filling omitted preferences and suggesting an unrequested routine. |
 | What keeps an assistant active between conversations? | [OpenClaw, Proactivity SDK, dot](PROJECTS.md) | Heartbeats, persistent goals, events, schedules, and user controls. |
 | What changes when the assistant sees the physical world? | [Satori](https://arxiv.org/abs/2410.16668), [ProMemAssist](papers/conference/UIST2025/promemassist-working-memory-wearable.md), [Vinci2 / EgoMemo](papers/arxiv/2026-07/vinci2-egoserve-proactive-video-assistance.md) | User-state inference, memory, and decisions to intervene or remain silent. |

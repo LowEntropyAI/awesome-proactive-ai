@@ -19,6 +19,9 @@ The key question is not whether proactive help is useful in principle, but wheth
 
 | Paper | Contribution | Use It For |
 |---|---|---|
+| **[SIMPL](https://arxiv.org/abs/2612.21785)** | Desktop activity prototypes improve timing accuracy while instance memory remains stronger at picking the content. | Evaluate when to offer help separately from what to suggest. |
+| **[ProSeek-Bench](https://arxiv.org/abs/2612.26541)** | Mobile agents can propose the right need without acquiring the evidence to justify acting now. | Compare proposals with timestamped search receipts and no-need controls. |
+| **[TACT](https://arxiv.org/abs/2612.08063)** | Simulates how habits and receptivity change the value of the same question. | Vary the cost of asking independently of ambiguity. |
 | **Need Help?** | Shows proactive IDE assistance can help but depends heavily on timing and user control. | Grounding intervention timing in human programming studies. |
 | **Assistance or Disruption?** | Frames proactive AI programming support as a tradeoff between efficiency and workflow disruption. | Arguing that interruption cost must be a first-class metric. |
 | **Developer Interaction Patterns with Proactive AI** | Uses real IDE field data to show suggestions at workflow boundaries are more likely to be accepted. | Designing timing policies for deployed coding assistants. |
