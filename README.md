@@ -694,6 +694,7 @@ For detailed comparison, see [BENCHMARKS.md](BENCHMARKS.md).
 | 2026-11 | **EgoUseBench** | EgoUseBench | computer-use agents | adapting tasks to evolving first-person context | [Paper](https://arxiv.org/abs/2611.34466) [Dataset](https://huggingface.co/datasets/yurun-chen/EgoUseBench) |
 | 2026-11 | **JARVIS-Bench** | JARVIS-Bench | real-user daily traces | personal memory and help-trigger judgment | [Paper](https://arxiv.org/abs/2611.40844) [Code](https://github.com/AgentMemoryWorld/JARVIS-Bench) [Dataset](https://huggingface.co/datasets/WZDavid/JARVIS-Bench) |
 | 2026-12 | **LifeTrail** | LifeTrail | real-world lifelogs | memory and should-disturb judgments | [Paper](https://arxiv.org/abs/2612.09085) |
+| 2026-11 | **IVG-Bench** | Interactive Visual Gym | interactive simulated worlds (cooking, household, mobile UI) with simulated human users | closed-loop multi-turn assistance: in-time task success, user-mistake detection, and interaction quality | [Paper](https://arxiv.org/abs/2611.08286) [Code](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) [Dataset](https://huggingface.co/datasets/michaelzch001/IVG-Bench) |
 
 ---
 
