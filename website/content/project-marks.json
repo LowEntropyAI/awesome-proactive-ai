@@ -66,5 +66,9 @@
   "mistlabs-ambi": [
     "https://www.ambi.ai/images/ambi-logo.svg",
     "Logo glyph · Mistlabs"
+  ],
+  "orkas": [
+    "https://raw.githubusercontent.com/Orkas-AI/Orkas/main/src/resources/icons/icon.png",
+    "Official app icon"
   ]
 }

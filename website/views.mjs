@@ -33,7 +33,8 @@ const productNames = {
   'manus-cue':['Manus','Cue','Group delegation','群聊任务委派'],
   'grok-bot':['xAI','Grok Bot','Scheduled routines','定时与事件触发'],
   'claude-duet':['Anthropic','Claude Duet','Connected work apps','连接工作应用'],
-  'mistlabs-ambi':['Mistlabs','Ambi','Ambient context','环境上下文']
+  'mistlabs-ambi':['Mistlabs','Ambi','Ambient context','环境上下文'],
+  orkas:['Orkas','Orkas','Project task activation','项目待办触发']
 };
 function projectMasthead(p) {
   const [publisher,name,en,zh]=productNames[p.id] || ['Project',p.title,p.groupLabel,p.groupZh];
