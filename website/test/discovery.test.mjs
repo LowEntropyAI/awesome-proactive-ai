@@ -15,7 +15,7 @@ test('product mastheads pair their name and purpose with a decorative transparen
  for(const p of catalog.projects.filter(p=>p.group==='product')){
   const masthead=page.match(new RegExp('<a class="directory-cover type-cover" data-brand="'+p.id+'"[^>]+>(.*?)</a>'))?.[1];
   assert.ok(masthead,p.id);assert.match(masthead,/<small>.+?<\/small><h3>.+?<\/h3>/);assert.match(masthead,/data-zh=/);
-  assert.ok(masthead.includes('/brands/'+p.id+(p.id==='manus-cue'?'.png':'.clear.png')+'"'));assert.match(masthead,/<img class="product-mark"[^>]* alt=""/);
+  assert.ok(masthead.includes('/brands/'+p.id+(['manus-cue','casama'].includes(p.id)?'.png':'.clear.png')+'"'));assert.match(masthead,/<img class="product-mark"[^>]* alt=""/);
  }
 });
 test('WakeGate opens with its linked title, without a placeholder or figure credit',()=>{

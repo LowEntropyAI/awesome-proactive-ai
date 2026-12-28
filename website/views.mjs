@@ -34,6 +34,7 @@ const productNames = {
   'grok-bot':['xAI','Grok Bot','Scheduled routines','定时与事件触发'],
   'claude-duet':['Anthropic','Claude Duet','Connected work apps','连接工作应用'],
   'mistlabs-ambi':['Mistlabs','Ambi','Ambient context','环境上下文'],
+  casama:['Casama','Casama','Check-ins and watchers','主动问候与条件监控'],
   orkas:['Orkas','Orkas','Project task activation','项目待办触发']
 };
 function projectMasthead(p) {
