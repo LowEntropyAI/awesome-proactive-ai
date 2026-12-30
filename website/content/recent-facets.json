@@ -12,6 +12,7 @@
     "clarifyva": {"question":["clarification","timing"],"context":["digital","dialogue"],"mechanism":["reasoning"],"evidence":["human"]},
     "recall-is-not-enough": {"question":["personalization","need"],"context":["personal","dialogue"],"mechanism":["memory"],"evidence":["benchmark"]},
     "dcl": {"question":["timing","need"],"context":["streaming","multimodal"],"mechanism":["runtime"],"evidence":["human"]},
+    "tickcua": {"question":["timing"],"context":["streaming","digital"],"mechanism":["memory","learning"],"evidence":["benchmark"]},
     "duplexcua-bench": {"question":["timing","safety"],"context":["streaming","digital","dialogue"],"mechanism":["runtime"],"evidence":["benchmark"]},
     "aicc-bench": {"question":["timing","need"],"context":["streaming","dialogue"],"mechanism":["reasoning"],"evidence":["benchmark"]},
     "alice": {"question":["timing","personalization"],"context":["streaming","dialogue","personal"],"mechanism":["runtime","memory"],"evidence":["benchmark"]},

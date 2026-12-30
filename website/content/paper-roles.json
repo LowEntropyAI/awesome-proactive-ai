@@ -12,6 +12,7 @@
     "clarifyva": "adjacent",
     "recall-is-not-enough": "supporting",
     "dcl": "core",
+    "tickcua": "supporting",
     "duplexcua-bench": "supporting",
     "aicc-bench": "supporting",
     "alice": "core",
