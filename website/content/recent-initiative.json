@@ -12,6 +12,7 @@
     "clarifyva": {"kind":"ask","en":"Asks before running a visual analysis when a different interpretation would materially change the workflow.","zh":"在不同理解可能改变分析流程时，先向用户确认再执行。"},
     "recall-is-not-enough": {"kind":"eval","en":"Tests whether an assistant applies a remembered fact when a later request leaves the connection implicit.","zh":"检验助手能否在用户没有明说时主动用上相关记忆。"},
     "dcl": {"kind":"act","en":"Uses gaze to decide when to surface a VR tool and how prominent its cue should be.","zh":"根据视线判断何时显示 VR 工具，并逐步调节提示强度。"},
+    "tickcua": {"kind":"eval","en":"Tests when to click or keep waiting under a fixed command as alerts vanish and controls become available.","zh":"给定一条指令，评测智能体能否在提示消失、按钮解锁后判断何时点击、何时继续等待。"},
     "duplexcua-bench": {"kind":"eval","en":"Checks whether an agent ignores side talk and changes its actual clicks after a spoken correction.","zh":"检查电脑助手能否忽略旁人谈话，并在用户纠正后改变实际操作。"},
     "aicc-bench": {"kind":"eval","en":"Tracks when another search is needed and when the listener actually hears a correct answer.","zh":"追踪语音助手何时需要再检索，以及用户何时真正听到正确答案。"},
     "alice": {"kind":"act","en":"Tests whether a voice companion starts a relevant turn on its own while respecting interruptions.","zh":"测试语音伙伴能否自行发起合适的话轮，并在被打断时让出话语权。"},

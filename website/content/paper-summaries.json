@@ -12,6 +12,7 @@
     "clarifyva": "Designing questions about consequential choices in visual analytics.",
     "recall-is-not-enough": "Separating recall from appropriate use of personal information.",
     "dcl": "Testing cue prominence independently from the moment of interruption.",
+    "tickcua": "Testing whether earlier events guide a timely click when the final screen alone is ambiguous.",
     "duplexcua-bench": "Checking whether an action has really stopped after a spoken interruption.",
     "aicc-bench": "Comparing time to useful content with time to first audio.",
     "alice": "Comparing spontaneous speech with handling interruptions in the same runtime.",
