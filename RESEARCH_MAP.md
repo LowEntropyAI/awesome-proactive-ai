@@ -164,6 +164,7 @@ Evaluation remains fragmented. Useful benchmarks isolate proactive dimensions in
 | **ProactiveEval** | Splits proactive dialogue into target planning and dialogue guidance. | Dialogue benchmark design and LLM-as-judge protocols. |
 | **ContextClarify** | Pairs ambiguous VQA cases with non-ambiguous contrasts and scores both asking and final answering. | Testing whether multimodal agents ask selectively rather than universally. |
 | **Ambig-SWE** | Separates detection, question generation, and post-clarification coding success. | Locating which stage fails in interactive coding agents. |
+| **[Asking or Confirming?](papers/arxiv/2026-12/asking-or-confirming.md)** | Compares real and simulated responses to agent-generated clarification menus; separates menu participation from option choice. | Validate user simulators against human responses and estimate which clarification interruptions bring new input. |
 | **Full-Duplex Floor Selection** | Holds conversational context constant while varying whether content warrants intervention. | Measuring proactive speech initiation independently from ordinary turn taking. |
 | **ProAgentBench** | Uses real workflow logs to evaluate when-to-assist and how-to-assist. | Measuring sim-to-real gaps in proactive assistance. |
 | **PIRA-Bench** | Measures proactive GUI intent recommendation from continuous screenshots. | GUI-specific proactive evaluation. |

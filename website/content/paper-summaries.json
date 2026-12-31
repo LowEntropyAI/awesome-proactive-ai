@@ -1,4 +1,5 @@
 {
+    "asking-or-confirming": "Evaluating clarification with real user responses rather than assuming every user selects a menu option.",
     "onset": "Isolating the opportunity cost of delaying clarification.",
     "duplexone": "Testing the delay between an interruption and the next visible action.",
     "jev-interaction": "Checking whether audio buffering defeats a turn-taking rule.",

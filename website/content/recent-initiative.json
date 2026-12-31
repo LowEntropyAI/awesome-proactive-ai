@@ -1,4 +1,5 @@
 {
+    "asking-or-confirming": {"kind":"eval","en":"Audits how real and simulated users respond when an agent asks a clarifying question, and retrospectively estimates which questions may be worth asking.","zh":"比较真实用户与模拟用户对智能体澄清问题的回答，并回顾性评估哪些提问可能值得提出。"},
     "onset": {"kind":"ask","en":"Moves one clarifying question earlier or later while holding the search budget fixed.","zh":"在固定检索预算下比较先澄清与先搜索的代价。"},
     "duplexone": {"kind":"support","en":"Shares one timeline across speech and screen actions so a live correction can stop a pending click.","zh":"让语音和屏幕操作共享时间线，便于用户中途叫停或改动操作。"},
     "jev-interaction": {"kind":"support","en":"Lets a designer decide whether a voice assistant should yield immediately or finish its sentence first.","zh":"让语音助手在被打断时选择立即让出话轮或先说完当前句子。"},
