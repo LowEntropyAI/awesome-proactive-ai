@@ -1,4 +1,5 @@
 {
+    "asking-or-confirming": {"question":["clarification","timing"],"context":["dialogue","digital"],"mechanism":[],"evidence":["human"]},
     "onset": {"question":["clarification","timing"],"context":["dialogue"],"mechanism":["reasoning"],"evidence":["benchmark"]},
     "duplexone": {"question":["timing","safety"],"context":["streaming","digital","dialogue"],"mechanism":["learning"],"evidence":["benchmark"]},
     "jev-interaction": {"question":["timing"],"context":["streaming","dialogue"],"mechanism":["runtime"],"evidence":["benchmark"]},
