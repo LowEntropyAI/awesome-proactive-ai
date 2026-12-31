@@ -224,6 +224,7 @@ The complete bibliography retains five research areas for archival browsing. Use
 | 2026-12 | **The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance** | arXiv 2612 | `Clarification` · `Personalization` · `Dialogue` · `Definition` | [Paper](https://arxiv.org/abs/2612.26901) [Notes](papers/arxiv/2026-12/the-price-of-asking-again.md) |
 | 2026-12 | **DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR** | arXiv 2612 | `Intervention Timing` · `Intent Inference` · `Streaming` · `Multimodal / Wearable` · `Human Factors` | [Paper](https://arxiv.org/abs/2612.32484) [Notes](papers/arxiv/2026-12/dcl.md) |
 | 2026-12 | **Designing Accessible Oversight of Household Robots with Blind and Low-Vision People** | arXiv 2612 | `Safety & Consent` · `Intervention Timing` · `Embodied` · `Multimodal / Wearable` · `Human Factors` | [Paper](https://arxiv.org/abs/2612.36538) [Notes](papers/arxiv/2026-12/accessible-robot-oversight.md) |
+| 2026-12 | **Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions** | arXiv 2612 | `Clarification` · `Human Factors` · `Real-world Data` · `Simulation` · `Intervention Timing` | [Paper](https://arxiv.org/abs/2612.49042) [Code](https://github.com/ZihanChen1995/asking-or-confirming) [Notes](papers/arxiv/2026-12/asking-or-confirming.md) |
 
 ### Proactive Interaction and Planning
 
